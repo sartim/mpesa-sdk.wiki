@@ -1,3 +1,4 @@
+__Generate Token__
 
     from mpesa_sdk.gateway import Mpesa
 
